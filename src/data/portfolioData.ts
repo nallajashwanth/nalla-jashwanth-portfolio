@@ -39,7 +39,7 @@ export const PROJECTS_DATA: Project[] = [
     ],
     githubUrl: 'https://github.com/nallajashwanth/Flipkart-AI-Dashboard',
     liveDemoUrl: 'https://nallajashwanth-flipkart-ai-dashboard-flipkart-dashboard-kbgx7u.streamlit.app/',
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop',
+    image: '/images/flipkart.png',
     featured: true,
     metrics: '91% Model Accuracy | 10k+ Reviews Analyzed | Real-Time Sentiment Breakdown'
   },
