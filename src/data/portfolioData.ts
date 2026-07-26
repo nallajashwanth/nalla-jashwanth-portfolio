@@ -90,7 +90,7 @@ export const PROJECTS_DATA: Project[] = [
       'Clean interactive map visualization with line color accents'
     ],
     githubUrl: 'https://github.com/nallajashwanth/Hyderabad-Metro-Android-App',
-    liveDemoUrl: 'https://github.com/nallajashwanth',
+    liveDemoUrl: "/apps/metro-app.apk",
     image: "/images/hyderabad-metro.png",
     featured: true,
     metrics: '57+ Stations Mapped | Instant Route Computations | Smart Fare Estimator'
