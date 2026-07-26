@@ -70,7 +70,7 @@ export const PROJECTS_DATA: Project[] = [
     metrics: '94.2% Test Accuracy | 4 Vehicle Classes | SVM Classification'
   },
   {
-    id: 'hyderabad-metro',
+    id: 'Hyderabad-metro',
     title: 'Smart Hyderabad Metro App',
     subtitle: 'Transit Planning & Route Optimization Platform',
     category: 'Web Development',
@@ -91,7 +91,7 @@ export const PROJECTS_DATA: Project[] = [
     ],
     githubUrl: 'https://github.com/nallajashwanth/Hyderabad-Metro-Android-App',
     liveDemoUrl: 'https://github.com/nallajashwanth',
-    image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=1200&auto=format&fit=crop',
+    image: "/images/hyderabad-metro.png",
     featured: true,
     metrics: '57+ Stations Mapped | Instant Route Computations | Smart Fare Estimator'
   }
@@ -123,7 +123,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     specialization: 'Computer Science & Engineering (Artificial Intelligence & Machine Learning)',
     institution: 'Engineering Institute / University',
     timeline: '2023 - 2027 (Pursuing)',
-    grade: 'Cumulative GPA: 8.5+ / 10.0',
+    grade: 'Cumulative GPA: 8.5 / 10.0',
     location: 'Hyderabad, India',
     coursework: [
       'Data Structures & Algorithms',
@@ -147,7 +147,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     specialization: 'Mathematics, Physics & Chemistry',
     institution: 'Sri Chaitanya Junior College, DD Colony, Hyderabad',
     timeline: '2021 - 2023',
-    grade: 'Percentage: 95%+',
+    grade: 'Percentage: 90.8%',
     location: 'DD Colony, Hyderabad, Telangana, India',
     coursework: ['Mathematics (Calculus, Coordinate Geometry, Algebra)', 'Physics', 'Chemistry'],
     achievements: ['Secured Distinction with top tier academic score']
@@ -159,7 +159,7 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     id: 'cert-ibm-genai',
     title: 'IBM – Generative AI in Action',
     issuer: 'IBM',
-    issueDate: '2024',
+    issueDate: '2026',
     skillsCovered: ['Generative AI', 'Prompt Engineering', 'LLM Applications', 'AI Model Integration'],
     badgeColor: 'from-blue-600 to-indigo-600'
   },
@@ -167,7 +167,7 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     id: 'cert-tata-genai-forage',
     title: 'Tata GenAI Powered Data Analytics Job Simulation',
     issuer: 'Tata / Forage',
-    issueDate: '2024',
+    issueDate: '2025',
     skillsCovered: ['Generative AI Data Analytics', 'Business Intelligence', 'Data Insights', 'Executive Dashboarding'],
     badgeColor: 'from-cyan-600 to-blue-600'
   },
@@ -175,7 +175,7 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     id: 'cert-hackwithhyderabad',
     title: 'HackWithHyderabad Participation Certificate',
     issuer: 'HackWithHyderabad Hackathon',
-    issueDate: '2024',
+    issueDate: '2025',
     skillsCovered: ['Hackathon Project Development', 'Rapid Prototyping', 'Team Problem Solving', 'Web & Data Solutions'],
     badgeColor: 'from-purple-600 to-pink-600'
   }
