@@ -181,7 +181,7 @@ export const CERTIFICATIONS_DATA: Certification[] = [
   },
   {
     id: 'cert-Oracle',
-    title: 'Agentic Ai certified Foundations Associate',
+    title: 'Oracle - Agentic Ai certified Foundations Associate',
     issuer: 'Oracle Certified Foundations Associate - Agentic AI',
     issueDate: '2026',
     skillsCovered: ['Artificial Intelligence(AI)','Machine Learning','Generative AI',
