@@ -65,7 +65,7 @@ export const PROJECTS_DATA: Project[] = [
     ],
     githubUrl: 'https://github.com/nallajashwanth/Vehicle-Type-Classification-SVM',
     liveDemoUrl: 'https://github.com/nallajashwanth',
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop',
+    image: 'https://images.flipkart-dashboard.png",/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop',
     featured: true,
     metrics: '94.2% Test Accuracy | 4 Vehicle Classes | SVM Classification'
   },
