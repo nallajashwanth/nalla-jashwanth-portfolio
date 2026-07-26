@@ -4,7 +4,7 @@ export const PERSONAL_INFO = {
   name: 'Nalla Jashwanth',
   headline: 'B.Tech CSE (AI & ML) Student | Aspiring Data Analyst, Data Scientist & Web Developer',
   bio: 'Enthusiastic Computer Science undergraduate specializing in Artificial Intelligence & Machine Learning. Passionate about data analytics, predictive modeling, machine learning algorithms, and building modern responsive web applications.',
-  email: 'jashwanth.nalla2004@gmail.com',
+  email: 'nallasrinivasgoud@gmail.com',
   location: 'Hyderabad, Telangana, India',
   github: 'https://github.com/nallajashwanth',
   linkedin: 'https://www.linkedin.com/in/nalla-jashwanth-021176287',
