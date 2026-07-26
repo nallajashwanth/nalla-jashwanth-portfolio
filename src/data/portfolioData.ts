@@ -178,5 +178,14 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     issueDate: '2025',
     skillsCovered: ['Hackathon Project Development', 'Rapid Prototyping', 'Team Problem Solving', 'Web & Data Solutions'],
     badgeColor: 'from-purple-600 to-pink-600'
+  },
+  {
+    id: 'cert-Oracle',
+    title: 'Agentic Ai certified Foundations Associate',
+    issuer: 'Oracle Certified Foundations Associate - Agentic AI',
+    issueDate: '2026',
+    skillsCovered: ['Artificial Intelligence(AI)','Machine Learning','Generative AI',
+'Agentic AI','AI Fundamentals'],
+    badgeColor: 'from-purple-600 to-pink-600'
   }
 ];
