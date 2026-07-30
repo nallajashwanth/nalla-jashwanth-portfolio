@@ -108,7 +108,7 @@ export const SKILLS_DATA: Skill[] = [
   { name: 'Python', category: 'Data Science & AI', level: 88, iconName: 'Code', description: 'Core programming language for Data Science, ML pipelines & Analysis', featured: true },
   { name: 'Machine Learning (SVM)', category: 'Data Science & AI', level: 82, iconName: 'Brain', description: 'Regression, Classification, SVM, Decision Trees, Clustering & Model Tuning', featured: true },
   { name: 'Deep Learning', category: 'Data Science & AI', level: 82, iconName: 'Cpu', description: ' Neural Model Evaluation & Fine-Tuning', featured: true },
-  { name: 'Natural Language Processing (NLP)', category: 'Data Science & AI', level: 60, iconName: 'MessageSquare', description: 'Text Preprocessing, Sentiment Analysis,  featured: true },
+  { name: 'Natural Language Processing (NLP)', category: 'Data Science & AI', level: 60, iconName: 'MessageSquare', description: 'Text Preprocessing, Sentiment Analysis',  featured: true },
 
   // Programming & Web
   { name: 'Java', category: 'Programming & Web', level: 80, iconName: 'Coffee', description: 'Object-Oriented Programming (OOP) concepts & Core Java algorithms' },
