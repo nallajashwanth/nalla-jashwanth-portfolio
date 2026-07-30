@@ -71,11 +71,11 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: 'Hyderabad-metro',
-    title: 'Smart Hyderabad Metro App - Build using AI Tool( with zero Knowledage of App development )',
+    title: 'Smart Hyderabad Metro App - AI-Assisted Development',
     subtitle: 'Transit Planning & Route Optimization Platform',
     category: 'Web Development',
-    description: 'I have Build with  An feature-packed urban transit app designed to simplify metro navigation with real-time route optimization, fare calculation, and station directories. Using Ai Tool having Zero Knowleadge of App Development ',
-    fullDescription: 'The Hyderabad Metro application provides seamless navigation across Red, Blue, and Green metro lines. It calculates optimal paths with minimum interchange times, estimates ticket fares, details station amenities, and offers station alerts.',
+    description: 'I have Build with  An feature-packed urban transit app designed to simplify metro navigation with real-time route optimization, fare calculation, and station directories.To Slove Real world Problem , Using Ai Tool having Zero Knowleadge of App Development ',
+    fullDescription: 'The Hyderabad Metro application provides seamless navigation across Red, Blue, and Green metro lines. It calculates optimal paths with minimum interchange times, estimates ticket fares, details station amenities, and offers station alerts and It Also Supports languages such has Telugu , Hindi , English',
     architecture: [
       'Modular Architecture pattern for frontend interface and route algorithms',
       'Asynchronous background operations for schedule rendering',
