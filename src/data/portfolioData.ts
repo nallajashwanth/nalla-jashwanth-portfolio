@@ -56,7 +56,7 @@ export const PROJECTS_DATA: Project[] = [
       'Support Vector Classifier (SVM) with Radial Basis Function (RBF) Kernel',
       'Confusion Matrix & ROC-AUC performance evaluation'
     ],
-    techStack: ['Python', 'SVM (Scikit-Learn)', 'Matplotlib', 'NumPy', 'Pandas'],
+    techStack: ['Python', 'SVM ', 'Matplotlib', 'NumPy', 'Pandas'],
     highlights: [
       'Achieved 94.2% test accuracy across 4 distinct vehicle classes',
       'Optimized hyperparameter C and gamma parameters via K-Fold Cross-Validation',
@@ -71,10 +71,10 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: 'Hyderabad-metro',
-    title: 'Smart Hyderabad Metro App',
+    title: 'Smart Hyderabad Metro App - Build using AI Tool( with zero Knowladage of App development )',
     subtitle: 'Transit Planning & Route Optimization Platform',
     category: 'Web Development',
-    description: 'A feature-packed urban transit app designed to simplify metro navigation with real-time route optimization, fare calculation, and station directories.',
+    description: 'I have Build with  An feature-packed urban transit app designed to simplify metro navigation with real-time route optimization, fare calculation, and station directories. Using Ai Tool having Zero Knowleadge of App Development ',
     fullDescription: 'The Hyderabad Metro application provides seamless navigation across Red, Blue, and Green metro lines. It calculates optimal paths with minimum interchange times, estimates ticket fares, details station amenities, and offers station alerts.',
     architecture: [
       'Modular Architecture pattern for frontend interface and route algorithms',
@@ -99,21 +99,20 @@ export const PROJECTS_DATA: Project[] = [
 
 export const SKILLS_DATA: Skill[] = [
   // Data Analytics
-  { name: 'SQL & Database Management', category: 'Data Analytics', level: 90, iconName: 'Database', description: 'Complex Queries, Joins, Window Functions, Aggregations & Schema Design', featured: true },
-  { name: 'Pandas & NumPy', category: 'Data Analytics', level: 92, iconName: 'Table', description: 'Data Wrangling, Cleaning, Manipulations & Numerical Computing', featured: true },
-  { name: 'Data Visualization (Matplotlib, Seaborn)', category: 'Data Analytics', level: 88, iconName: 'BarChart2', description: 'Statistical Plots, Distribution Dashboards & Business Insights', featured: true },
-  { name: 'PowerBI / Tableau', category: 'Data Analytics', level: 82, iconName: 'PieChart', description: 'Interactive Business Intelligence Dashboards and KPI Reporting', featured: true },
+  { name: 'SQL & Database Management', category: 'Data Analytics', level:79 , iconName: 'Database', description: 'Complex Queries, Joins, Window Functions, Aggregations & Schema Design', featured: true },
+  { name: 'Pandas & NumPy', category: 'Data Analytics', level: 78, iconName: 'Table', description: 'Data Wrangling, Cleaning, Manipulations & Numerical Computing', featured: true },
+  { name: 'Data Visualization (Matplotlib, Seaborn)', category: 'Data Analytics', level: 85, iconName: 'BarChart2', description: 'Statistical Plots, Distribution Dashboards & Business Insights', featured: true },
+  { name: 'PowerBI / Tableau', category: 'Data Analytics', level: 71, iconName: 'PieChart', description: 'Interactive Business Intelligence Dashboards and KPI Reporting', featured: true },
 
   // Data Science & AI
-  { name: 'Python', category: 'Data Science & AI', level: 94, iconName: 'Code', description: 'Core programming language for Data Science, ML pipelines & Analysis', featured: true },
-  { name: 'Machine Learning (Scikit-Learn, SVM)', category: 'Data Science & AI', level: 88, iconName: 'Brain', description: 'Regression, Classification, SVM, Decision Trees, Clustering & Model Tuning', featured: true },
-  { name: 'Deep Learning & Neural Networks', category: 'Data Science & AI', level: 82, iconName: 'Cpu', description: 'PyTorch, TensorFlow, Neural Model Evaluation & Fine-Tuning', featured: true },
-  { name: 'Natural Language Processing (NLP)', category: 'Data Science & AI', level: 85, iconName: 'MessageSquare', description: 'Text Preprocessing, Sentiment Analysis, TF-IDF & NLTK Pipeline', featured: true },
+  { name: 'Python', category: 'Data Science & AI', level: 88, iconName: 'Code', description: 'Core programming language for Data Science, ML pipelines & Analysis', featured: true },
+  { name: 'Machine Learning (SVM)', category: 'Data Science & AI', level: 82, iconName: 'Brain', description: 'Regression, Classification, SVM, Decision Trees, Clustering & Model Tuning', featured: true },
+  { name: 'Deep Learning', category: 'Data Science & AI', level: 82, iconName: 'Cpu', description: ' Neural Model Evaluation & Fine-Tuning', featured: true },
+  { name: 'Natural Language Processing (NLP)', category: 'Data Science & AI', level: 60, iconName: 'MessageSquare', description: 'Text Preprocessing, Sentiment Analysis,  featured: true },
 
   // Programming & Web
-  { name: 'Java', category: 'Programming & Web', level: 84, iconName: 'Coffee', description: 'Object-Oriented Programming (OOP) concepts & Core Java algorithms' },
-  { name: 'React & Web UI Engineering', category: 'Programming & Web', level: 82, iconName: 'Layout', description: 'Modern responsive web interfaces, State management & Component architecture', featured: true },
-  { name: 'HTML5 & CSS3', category: 'Programming & Web', level: 88, iconName: 'Code', description: 'Semantic markup, Flexbox, Grid layouts, Glassmorphism & Custom styling' }
+  { name: 'Java', category: 'Programming & Web', level: 80, iconName: 'Coffee', description: 'Object-Oriented Programming (OOP) concepts & Core Java algorithms' },
+  { name: 'HTML & CSS', category: 'Programming & Web', level: 77, iconName: 'Code', description:'Professional interfaces', featured: true  }
 ];
 
 export const EDUCATION_DATA: EducationItem[] = [
