@@ -71,7 +71,7 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: 'Hyderabad-metro',
-    title: 'Smart Hyderabad Metro App - Build using AI Tool( with zero Knowladage of App development )',
+    title: 'Smart Hyderabad Metro App - Build using AI Tool( with zero Knowledage of App development )',
     subtitle: 'Transit Planning & Route Optimization Platform',
     category: 'Web Development',
     description: 'I have Build with  An feature-packed urban transit app designed to simplify metro navigation with real-time route optimization, fare calculation, and station directories. Using Ai Tool having Zero Knowleadge of App Development ',
@@ -99,7 +99,7 @@ export const PROJECTS_DATA: Project[] = [
 
 export const SKILLS_DATA: Skill[] = [
   // Data Analytics
-  { name: 'SQL & Database Management', category: 'Data Analytics', level:79 , iconName: 'Database', description: 'Complex Queries, Joins, Window Functions, Aggregations & Schema Design', featured: true },
+  { name: 'SQL & Database Management', category: 'Data Analytics', level:79 , iconName: 'Database', description: 'Understanding Queries, Joins, Window Functions, Aggregations', featured: true },
   { name: 'Pandas & NumPy', category: 'Data Analytics', level: 78, iconName: 'Table', description: 'Data Wrangling, Cleaning, Manipulations & Numerical Computing', featured: true },
   { name: 'Data Visualization (Matplotlib, Seaborn)', category: 'Data Analytics', level: 85, iconName: 'BarChart2', description: 'Statistical Plots, Distribution Dashboards & Business Insights', featured: true },
   { name: 'PowerBI / Tableau', category: 'Data Analytics', level: 71, iconName: 'PieChart', description: 'Interactive Business Intelligence Dashboards and KPI Reporting', featured: true },
@@ -112,7 +112,7 @@ export const SKILLS_DATA: Skill[] = [
 
   // Programming & Web
   { name: 'Java', category: 'Programming & Web', level: 80, iconName: 'Coffee', description: 'Object-Oriented Programming (OOP) concepts & Core Java algorithms' },
-  { name: 'HTML & CSS', category: 'Programming & Web', level: 77, iconName: 'Code', description:'Professional interfaces', featured: true  }
+  { name: 'HTML & CSS', category: 'Programming & Web', level: 65, iconName: 'Code', description:'Professional interfaces', featured: true  }
 ];
 
 export const EDUCATION_DATA: EducationItem[] = [
