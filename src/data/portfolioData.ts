@@ -148,7 +148,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     timeline: '2021 - 2023',
     grade: 'Percentage: 90.8%',
     location: 'DD Colony, Hyderabad, Telangana, India',
-    coursework: ['Mathematics (Calculus, Coordinate Geometry)', 'Physics', 'Chemistry'],
+    coursework: ['Mathematics (Calculus, Coordinate Geometry,Algebra)', 'Physics', 'Chemistry'],
     achievements: ['Secured Distinction with top tier academic score']
   }
 ];
